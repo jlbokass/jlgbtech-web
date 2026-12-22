@@ -1,15 +1,18 @@
 :root {
-  --color-background: #0b0d12;
-  --color-background-soft: #10131a;
+  color-scheme: light;
+  --color-background: #ffffff;
+  --color-background-soft: #f5f7fa;
 
-  --color-surface: #151922;
-  --color-surface-hover: #1b202b;
+  --color-surface: #f5f7fa;
+  --color-surface-hover: #eef2f7;
 
-  --color-text: #f5f7fa;
-  --color-text-muted: #9ca3af;
+  --color-text: #0f172a;
+  --color-text-muted: #475569;
 
-  --color-accent: #6ea8fe;
-  --color-border: #293040;
+  --color-accent: #2563eb;
+  --color-accent-hover: #1d4ed8;
+  --color-border: #d7dfe9;
+  --color-border-strong: #64748b;
 
   --container-width: 1200px;
 
@@ -149,11 +152,10 @@ main {
   z-index: 100;
   top: 0;
 
-  border-bottom: 1px solid
-  rgba(255, 255, 255, 0.06);
+  border-bottom: 1px solid var(--color-border);
 
   background:
-    rgba(11, 13, 18, 0.9);
+    rgba(255, 255, 255, 0.94);
 
   backdrop-filter: blur(18px);
 }
@@ -328,23 +330,22 @@ main {
 }
 
 .button:focus-visible {
-  outline: 3px solid
-  rgba(110, 168, 254, 0.4);
+  outline: 3px solid var(--color-accent);
 
   outline-offset: 3px;
 }
 
 .button--primary {
-  background: var(--color-text);
+  background: var(--color-accent);
   color: var(--color-background);
 }
 
 .button--primary:hover {
-  background: var(--color-accent);
+  background: var(--color-accent-hover);
 }
 
 .button--secondary {
-  border-color: var(--color-border);
+  border-color: var(--color-border-strong);
 
   background: transparent;
 }
@@ -433,7 +434,7 @@ main {
 
 .expertise-card:hover,
 .project-card:hover {
-  border-color: #3c465a;
+  border-color: var(--color-border-strong);
 
   background: var(--color-surface-hover);
 
